@@ -2,18 +2,18 @@
  {
   "wallet": "0x63d43bbb87f85af03b8f2f9e2fad7b54334fa2f1",
   "name": "wokerjoesleeper",
-  "score": 46.9196,
-  "roi": 9.931,
+  "score": 46.9029,
+  "roi": 9.928,
   "win": 0.82,
-  "pnl": 577481
+  "pnl": 577290
  },
  {
-  "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
-  "name": "ax2026",
-  "score": 1.7479,
-  "roi": 0.317,
-  "win": 0.96,
-  "pnl": 557468
+  "wallet": "0x5966db1fe50763c9e3c014d756369bad07e1f804",
+  "name": "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
+  "score": 2.3645,
+  "roi": 0.441,
+  "win": 0.898,
+  "pnl": 932222
  },
  {
   "wallet": "0x983eedfbd75803602e4a6e6ea9aab6dc6b9c6748",
@@ -24,27 +24,35 @@
   "pnl": 1758403
  },
  {
-  "wallet": "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc",
-  "name": "Po1yamory",
-  "score": 1.2555,
-  "roi": 0.251,
-  "win": 0.88,
-  "pnl": 473315
+  "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
+  "name": "ax2026",
+  "score": 1.5259,
+  "roi": 0.278,
+  "win": 0.96,
+  "pnl": 530031
  },
  {
-  "wallet": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-  "name": "fantasy7788",
-  "score": 0.3286,
-  "roi": 0.055,
-  "win": 0.945,
-  "pnl": 1855442
+  "wallet": "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc",
+  "name": "Po1yamory",
+  "score": 1.3094,
+  "roi": 0.258,
+  "win": 0.89,
+  "pnl": 515780
+ },
+ {
+  "wallet": "0xe40ecff63ec661d218a86c048186ac83389a9770",
+  "name": "lllllllIlll",
+  "score": 0.6577,
+  "roi": 0.117,
+  "win": 0.935,
+  "pnl": 1062943
  },
  {
   "wallet": "0xee00ba338c59557141789b127927a55f5cc5cea1",
   "name": "S-Works",
-  "score": 0.311,
-  "roi": 0.083,
+  "score": 0.2234,
+  "roi": 0.061,
   "win": 0.645,
-  "pnl": 604513
+  "pnl": 450510
  }
 ]
