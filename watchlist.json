@@ -24,11 +24,19 @@
   "pnl": 1238743
  },
  {
-  "wallet": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-  "name": "fantasy7788",
-  "score": 0.2354,
-  "roi": 0.04,
-  "win": 0.94,
-  "pnl": 1568267
+  "wallet": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
+  "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
+  "score": 0.6509,
+  "roi": 0.112,
+  "win": 0.97,
+  "pnl": 973716
+ },
+ {
+  "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
+  "name": "Robloxlegend2008",
+  "score": 0.4166,
+  "roi": 0.078,
+  "win": 0.83,
+  "pnl": 2753829
  }
 ]
