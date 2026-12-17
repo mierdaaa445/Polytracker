@@ -18,25 +18,17 @@
  {
   "wallet": "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc",
   "name": "Po1yamory",
-  "score": 2.0119,
-  "roi": 0.421,
+  "score": 1.9613,
+  "roi": 0.41,
   "win": 0.785,
-  "pnl": 1238743
+  "pnl": 1259585
  },
  {
   "wallet": "0xe16d3f2a5807999b358affd9445c3a09e45e5e30",
   "name": "0xE16D3F2A5807999b358aFfD9445C3a09E45E5e30-1776429210592",
-  "score": 0.6509,
-  "roi": 0.112,
-  "win": 0.97,
-  "pnl": 973716
- },
- {
-  "wallet": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-  "name": "Robloxlegend2008",
-  "score": 0.4166,
-  "roi": 0.078,
-  "win": 0.83,
-  "pnl": 2753829
+  "score": 0.7173,
+  "roi": 0.124,
+  "win": 0.965,
+  "pnl": 1027109
  }
 ]
