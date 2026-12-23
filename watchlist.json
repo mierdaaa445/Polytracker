@@ -2,10 +2,10 @@
  {
   "wallet": "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc",
   "name": "Po1yamory",
-  "score": 2.0037,
-  "roi": 0.418,
+  "score": 1.9947,
+  "roi": 0.416,
   "win": 0.785,
-  "pnl": 1296067
+  "pnl": 1293451
  },
  {
   "wallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
@@ -14,5 +14,13 @@
   "roi": 0.305,
   "win": 0.954,
   "pnl": 1853710
+ },
+ {
+  "wallet": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+  "name": "sinasinner",
+  "score": 0.6469,
+  "roi": 0.124,
+  "win": 0.876,
+  "pnl": 887503
  }
 ]
