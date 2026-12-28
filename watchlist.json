@@ -10,33 +10,25 @@
  {
   "wallet": "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc",
   "name": "Po1yamory",
-  "score": 1.8703,
-  "roi": 0.397,
-  "win": 0.78,
-  "pnl": 1109892
+  "score": 1.7212,
+  "roi": 0.369,
+  "win": 0.775,
+  "pnl": 1044707
  },
  {
   "wallet": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
   "name": "sinasinner",
-  "score": 0.8158,
-  "roi": 0.153,
-  "win": 0.874,
-  "pnl": 1212914
+  "score": 1.1559,
+  "roi": 0.21,
+  "win": 0.881,
+  "pnl": 1724833
  },
  {
   "wallet": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b",
   "name": "cosmicxbt",
-  "score": 0.8,
-  "roi": 0.197,
-  "win": 0.688,
-  "pnl": 797008
- },
- {
-  "wallet": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-  "name": "fantasy7788",
-  "score": 0.1903,
-  "roi": 0.033,
-  "win": 0.935,
-  "pnl": 1567246
+  "score": 0.8024,
+  "roi": 0.196,
+  "win": 0.694,
+  "pnl": 808690
  }
 ]
