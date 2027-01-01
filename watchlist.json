@@ -8,43 +8,35 @@
   "pnl": 2004959
  },
  {
-  "wallet": "0x56280cd4cf8f902b3971338ddb04038e9dbfabbc",
-  "name": "Po1yamory",
-  "score": 1.9809,
-  "roi": 0.418,
-  "win": 0.785,
-  "pnl": 1077311
- },
- {
-  "wallet": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-  "name": "sinasinner",
-  "score": 1.1048,
-  "roi": 0.202,
-  "win": 0.883,
-  "pnl": 1544922
- },
- {
   "wallet": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b",
   "name": "cosmicxbt",
-  "score": 0.9853,
-  "roi": 0.24,
-  "win": 0.696,
-  "pnl": 774418
+  "score": 0.9385,
+  "roi": 0.227,
+  "win": 0.704,
+  "pnl": 743390
  },
  {
   "wallet": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
   "name": "VirIntrepidus",
-  "score": 0.8064,
-  "roi": 0.14,
+  "score": 0.7762,
+  "roi": 0.135,
   "win": 0.958,
-  "pnl": 1078001
+  "pnl": 1036554
  },
  {
-  "wallet": "0xee00ba338c59557141789b127927a55f5cc5cea1",
-  "name": "S-Works",
-  "score": 0.2812,
-  "roi": 0.076,
-  "win": 0.635,
-  "pnl": 628493
+  "wallet": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
+  "name": "juice-fruit",
+  "score": 0.6926,
+  "roi": 0.121,
+  "win": 0.939,
+  "pnl": 1277333
+ },
+ {
+  "wallet": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+  "name": "ndb1",
+  "score": 0.5521,
+  "roi": 0.169,
+  "win": 0.56,
+  "pnl": 701090
  }
 ]
