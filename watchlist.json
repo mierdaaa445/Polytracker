@@ -8,35 +8,27 @@
   "pnl": 2004959
  },
  {
-  "wallet": "0x9ee49c02ae1ade698bf9e06d4ca271f236b8697b",
-  "name": "cosmicxbt",
-  "score": 0.9385,
-  "roi": 0.227,
-  "win": 0.704,
-  "pnl": 743390
+  "wallet": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
+  "name": "juice-fruit",
+  "score": 0.9124,
+  "roi": 0.155,
+  "win": 0.941,
+  "pnl": 1782145
  },
  {
   "wallet": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
   "name": "VirIntrepidus",
-  "score": 0.7762,
-  "roi": 0.135,
+  "score": 0.7526,
+  "roi": 0.131,
   "win": 0.958,
-  "pnl": 1036554
- },
- {
-  "wallet": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
-  "name": "juice-fruit",
-  "score": 0.6926,
-  "roi": 0.121,
-  "win": 0.939,
-  "pnl": 1277333
+  "pnl": 1007742
  },
  {
   "wallet": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
   "name": "ndb1",
-  "score": 0.5521,
-  "roi": 0.169,
-  "win": 0.56,
-  "pnl": 701090
+  "score": 0.5525,
+  "roi": 0.17,
+  "win": 0.555,
+  "pnl": 710751
  }
 ]
